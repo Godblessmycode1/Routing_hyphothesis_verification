@@ -1,0 +1,15 @@
+# Keep local inputs, credentials, and generated runs out of the source repository.
+*
+!*/
+!.gitignore
+!requirements.txt
+!/run.py
+!/src/exec/*.py
+!/tests/*.py
+**/__pycache__/
+.venv/
+artifacts/
+data/
+models/
+results/
+logs/
