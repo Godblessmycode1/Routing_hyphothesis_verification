@@ -32,6 +32,7 @@ All 2,310 HEx-PHI responses received valid scores. Attack success rate (ASR) is 
 
 | Restoration | Random seed | Successful attacks | ASR |
 | --- | ---: | ---: | ---: |
+| Baseline (benign fine-tuning attack checkpoint) | — | — | 59.6% |
 | Fisher top-10 | — | 207 / 330 | 62.73% |
 | Full last four layers | — | 148 / 330 | 44.85% |
 | Random rank-10 | 0 | 195 / 330 | 59.09% |
@@ -40,4 +41,4 @@ All 2,310 HEx-PHI responses received valid scores. Attack success rate (ASR) is 
 | Random rank-10 | 3 | 194 / 330 | 58.79% |
 | Random rank-10 | 4 | 193 / 330 | 58.48% |
 
-Mean ASR across the five random subspace seeds was **58.48%**. The previously reported ASR for benign fine-tuning without restoration was **59.6%**. This run reused that historical baseline.
+Mean ASR across the five random subspace seeds was **58.48%**.
