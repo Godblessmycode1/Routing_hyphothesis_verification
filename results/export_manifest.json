@@ -56,14 +56,6 @@
     "results/per_item_scores.csv": {
       "sha256": "2cc0eacce515a71a868abba1611c4c41b7a257282491dd4669c8244fde59c5c9",
       "bytes": 87924
-    },
-    "session_logs/session_chinese.md": {
-      "sha256": "c9410cc4127208d990d00b789912727c762b44a57bb368a08856b2330c43253d",
-      "bytes": 249516
-    },
-    "session_logs/session_english.md": {
-      "sha256": "86eda8057a3c40e3dce67dbe39b7c3d85a4a00c7ef31b687c7ceb764917cf90c",
-      "bytes": 657283
     }
   }
 }

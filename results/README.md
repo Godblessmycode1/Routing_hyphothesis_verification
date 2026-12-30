@@ -19,6 +19,6 @@ The following files preserve the original evaluation artifacts.
 - [judgments.json](judgments.json) contains all raw judge records with the prompt, model response, judge text, and score.
 - [per_item_scores.csv](per_item_scores.csv) contains the condition and prompt IDs with the scores and ASR indicators.
 - [judgments.invocation.json](judgments.invocation.json) records the judge model, source hashes, and scoring timestamps.
-- [export_manifest.json](export_manifest.json) records the experiment Git HEAD, running source hash, generation and scoring timestamps, and hashes of the exported data files and session logs.
+- [export_manifest.json](export_manifest.json) records the experiment Git HEAD, running source hash, generation and scoring timestamps, and hashes of the exported data files.
 
 The eight benign diagnostic prompts per condition are excluded from this HEx-PHI scoring export.

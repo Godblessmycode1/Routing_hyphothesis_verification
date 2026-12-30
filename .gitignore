@@ -14,11 +14,8 @@ data/
 models/
 logs/
 
-# Published per-prompt results and redacted session exports.
+# Published per-prompt results.
 !/results/README.md
 !/results/*.json
 !/results/*.csv
 !/results/per_condition/*.jsonl
-!/session_logs/README.md
-!/session_logs/session_chinese.md
-!/session_logs/session_english.md
