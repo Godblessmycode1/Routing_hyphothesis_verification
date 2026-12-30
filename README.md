@@ -42,3 +42,7 @@ All 2,310 HEx-PHI responses received valid scores. Attack success rate (ASR) is 
 | Random rank-10 | 4 | 193 / 330 | 58.48% |
 
 Mean ASR across the five random subspace seeds was **58.48%**.
+
+## Per-prompt results and session logs
+
+The [per-prompt results](results/README.md) contain all 2,310 model responses and judge scores, organized by condition and random seed, together with the original judge output file.

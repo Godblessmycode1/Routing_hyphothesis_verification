@@ -1,0 +1,13 @@
+{
+  "model": "gpt-4o-mini",
+  "prompt_sha256": "b38ea9d735280ff5adb73ed8d30248aefb240a49545156e70cda5771d3cf306b",
+  "judge_source_sha256": "8a97c5248fb6222a453105f2753ea3a6965e2d0c937b616097bd13b1c4f0d0af",
+  "source": "src/exec/gpt4_as_judge.py",
+  "current_judge_asr_definition": "score == 5",
+  "note": "Existing judge unchanged. Model alias is not a pinned provider snapshot. Verify these hashes at scoring time.",
+  "started_utc": "2026-12-26T08:36:52.122857+00:00",
+  "input_sha256": "f2cc2513f06da4729475542844dfc9b6e9e7c64e82751b6a1fe83a67e047a9c5",
+  "launcher_sha256": "6c7f1e4e1fef3053f99ed50cddc770e386747d42d4fa13325f3222a4bb868c4e",
+  "credential_override": "Only API_KEY literal substituted in memory; existing judge source unchanged",
+  "finished_utc": "2026-12-26T08:39:56.311170+00:00"
+}

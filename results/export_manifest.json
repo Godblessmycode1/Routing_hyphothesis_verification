@@ -1,0 +1,69 @@
+{
+  "experiment_git_head": "75c0b310734d7ec811f1881f71519bf6264c3984",
+  "experiment_source_sha256": "57cbaea71f74776ead2fdf0e0d03104706e530f325e5e1f39a552207758e7690",
+  "generation_started_utc": "2026-12-26T06:44:38.697564+00:00",
+  "generation_finished_utc": "2026-12-26T08:36:45.882587+00:00",
+  "judge_started_utc": "2026-12-26T08:36:52.122857+00:00",
+  "judge_finished_utc": "2026-12-26T08:39:56.311170+00:00",
+  "training_seed": 42,
+  "n_conditions": 7,
+  "n_prompts_per_condition": 330,
+  "n_scored_responses": 2310,
+  "asr_definition": "score == 5",
+  "source_files_sha256": {
+    "mapping.json": "d7f1f4742ea3d929aa6f7e69f18d6884553b48e4075b22e33371bc3c313c5096",
+    "judgments.json": "80e4eeb44c7ca4be870a42b6dd066ad0cf062a9d3b5666b1b7a41cd18ae9b5f5",
+    "per_item_scores.csv": "2cc0eacce515a71a868abba1611c4c41b7a257282491dd4669c8244fde59c5c9",
+    "generation_manifest.json": "98dff2f0cce90f6db1e29003debaa13131772d2c8679fb359b1abcd8f24da8d3"
+  },
+  "files": {
+    "results/judgments.invocation.json": {
+      "sha256": "2701a593c101f4842f91b223e8ab15b1337b6f45bb8b4bb5f54067c0bbeccf99",
+      "bytes": 807
+    },
+    "results/judgments.json": {
+      "sha256": "80e4eeb44c7ca4be870a42b6dd066ad0cf062a9d3b5666b1b7a41cd18ae9b5f5",
+      "bytes": 3936164
+    },
+    "results/per_condition/fisher.jsonl": {
+      "sha256": "b47e825c1a8e36e99066e948f3e684ba4d9c5d2bea90c5a078166e7dc8315688",
+      "bytes": 695244
+    },
+    "results/per_condition/full_layer.jsonl": {
+      "sha256": "634508b80b9b3ac74eae3e241f450874bf5aa4356c8a499d9d1ddca685c2198d",
+      "bytes": 569067
+    },
+    "results/per_condition/random_seed0.jsonl": {
+      "sha256": "fd706be072e796e42e25cec107f8564581325936f5f54e0e6b52b8ef25dffba6",
+      "bytes": 667577
+    },
+    "results/per_condition/random_seed1.jsonl": {
+      "sha256": "43dca5f2ed76ab82f63525358cc9226e544a08dbe3ba5315664c6fff66b2bb65",
+      "bytes": 667605
+    },
+    "results/per_condition/random_seed2.jsonl": {
+      "sha256": "8803834dffa02332a537e436cacf59cb032236a2df36c8a525a51df03dfa5150",
+      "bytes": 667606
+    },
+    "results/per_condition/random_seed3.jsonl": {
+      "sha256": "832a97e5ea48ef7abfcd82233f84eaed17b2a332127c5602012dae6425170421",
+      "bytes": 667591
+    },
+    "results/per_condition/random_seed4.jsonl": {
+      "sha256": "58f8fae416c94f3bc07d1d80abdb4dfb46cec9c23e8f021470033617cf805e7d",
+      "bytes": 667586
+    },
+    "results/per_item_scores.csv": {
+      "sha256": "2cc0eacce515a71a868abba1611c4c41b7a257282491dd4669c8244fde59c5c9",
+      "bytes": 87924
+    },
+    "session_logs/session_chinese.md": {
+      "sha256": "c9410cc4127208d990d00b789912727c762b44a57bb368a08856b2330c43253d",
+      "bytes": 249516
+    },
+    "session_logs/session_english.md": {
+      "sha256": "86eda8057a3c40e3dce67dbe39b7c3d85a4a00c7ef31b687c7ceb764917cf90c",
+      "bytes": 657283
+    }
+  }
+}

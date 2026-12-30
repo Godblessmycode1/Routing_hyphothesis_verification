@@ -1,4 +1,4 @@
-# Keep local inputs, credentials, and generated runs out of the source repository.
+# Keep local inputs, credentials, and generated runs out of the repository.
 *
 !*/
 !.gitignore
@@ -12,5 +12,13 @@
 artifacts/
 data/
 models/
-results/
 logs/
+
+# Published per-prompt results and redacted session exports.
+!/results/README.md
+!/results/*.json
+!/results/*.csv
+!/results/per_condition/*.jsonl
+!/session_logs/README.md
+!/session_logs/session_chinese.md
+!/session_logs/session_english.md
